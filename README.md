@@ -52,4 +52,7 @@ SDE Multiplicative Noise Removal
 We also extend our gratitude to An Vuong for the sde_multiplicative_noise_removal repository, which provided valuable insights into stochastic differential equations for noise removal.
 Vuong, A. (2025). sde_multiplicative_noise_removal [Source code]. GitHub. Retrieved from https://github.com/anvuongb/sde_multiplicative_noise_removal
 
-#Results
+# Results
+
+<img width="1416" height="511" alt="image" src="https://github.com/user-attachments/assets/40007657-1d15-4db9-9e6a-2a078f1ccd5f" />
+
