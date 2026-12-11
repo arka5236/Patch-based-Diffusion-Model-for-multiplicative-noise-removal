@@ -51,3 +51,5 @@ Hu, J. (2025). PaDIS: Patch-based Diffusion Models [Source code]. GitHub. Retrie
 SDE Multiplicative Noise Removal
 We also extend our gratitude to An Vuong for the sde_multiplicative_noise_removal repository, which provided valuable insights into stochastic differential equations for noise removal.
 Vuong, A. (2025). sde_multiplicative_noise_removal [Source code]. GitHub. Retrieved from https://github.com/anvuongb/sde_multiplicative_noise_removal
+
+#Results
